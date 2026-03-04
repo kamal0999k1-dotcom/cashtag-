@@ -1,0 +1,5 @@
+{
+  "name": "RubelPay",
+  "description": "A mobile-optimized payment app clone with keypad entry, user search, and simulated Face ID verification, using Russian Ruble currency.",
+  "requestFramePermissions": []
+}
